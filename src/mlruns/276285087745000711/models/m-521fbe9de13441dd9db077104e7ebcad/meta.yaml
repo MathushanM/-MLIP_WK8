@@ -1,0 +1,10 @@
+artifact_location: file:///workspaces/-MLIP_WK8/src/mlruns/276285087745000711/models/m-521fbe9de13441dd9db077104e7ebcad/artifacts
+creation_timestamp: 1762863498592
+experiment_id: '276285087745000711'
+last_updated_timestamp: 1762863501504
+model_id: m-521fbe9de13441dd9db077104e7ebcad
+model_type: null
+name: XGBoost
+source_run_id: 23ae9b56683944c492bbf9fe58dd4690
+status: 2
+status_message: null

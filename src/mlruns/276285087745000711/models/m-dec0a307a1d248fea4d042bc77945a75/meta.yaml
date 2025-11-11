@@ -1,0 +1,10 @@
+artifact_location: file:///workspaces/-MLIP_WK8/src/mlruns/276285087745000711/models/m-dec0a307a1d248fea4d042bc77945a75/artifacts
+creation_timestamp: 1762863466158
+experiment_id: '276285087745000711'
+last_updated_timestamp: 1762863469723
+model_id: m-dec0a307a1d248fea4d042bc77945a75
+model_type: null
+name: LinearRegression
+source_run_id: c3c6bbf68cc94868a0e0fd4165ca44f5
+status: 2
+status_message: null

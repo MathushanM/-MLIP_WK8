@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/-MLIP_WK8/src/mlruns/276285087745000711/c3c6bbf68cc94868a0e0fd4165ca44f5/artifacts
+end_time: 1762863469728
+entry_point_name: ''
+experiment_id: '276285087745000711'
+lifecycle_stage: active
+run_id: c3c6bbf68cc94868a0e0fd4165ca44f5
+run_name: LinearRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762863466102
+status: 3
+tags: []
+user_id: codespace

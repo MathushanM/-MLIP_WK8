@@ -1,0 +1,10 @@
+artifact_location: file:///workspaces/-MLIP_WK8/src/mlruns/276285087745000711/models/m-9765acf8ba784f6db2ed92feea045721/artifacts
+creation_timestamp: 1762863444387
+experiment_id: '276285087745000711'
+last_updated_timestamp: 1762863447885
+model_id: m-9765acf8ba784f6db2ed92feea045721
+model_type: null
+name: RandomForest
+source_run_id: 02d1c875278e4d2f9d1ae98138684335
+status: 2
+status_message: null

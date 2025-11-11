@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/-MLIP_WK8/mlruns/405705575216220029/7e25c20df1294b0992d7dfc7220d8fb3/artifacts
+end_time: 1762862993169
+entry_point_name: ''
+experiment_id: '405705575216220029'
+lifecycle_stage: active
+run_id: 7e25c20df1294b0992d7dfc7220d8fb3
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762862990348
+status: 3
+tags: []
+user_id: codespace
